@@ -18,6 +18,7 @@
     "service_worker": "src/background/service-worker.ts",
     "type": "module"
   },
+  "options_page": "src/options/index.html",
   "action": {
     "default_title": "BeastBlocker",
     "default_icon": {
